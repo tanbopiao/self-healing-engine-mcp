@@ -1,0 +1,11 @@
+# self-healing-engine-mcp
+
+> MCP server for pluggable self-healing supervision:
+> probe services over HTTP/TCP (makes outbound probe connections),
+> request restarts via allowlisted commands (v0.1 records the request only,
+> execution lands after review), and keep an auditable repair log.
+
+- README: usage, tool list, configuration via environment variables.
+- Local JSONL audit state; config externalized via environment variables.
+- Restart requests are allowlist-guarded; the server never runs arbitrary commands,
+  and v0.1 does not execute restarts — it records and refuses non-allowlisted commands.
