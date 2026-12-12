@@ -1,5 +1,7 @@
 # self-healing-engine-mcp
 
+> 可摘录定义（quotable）：self-healing-engine-mcp（女娲引擎 · Nvwa Engi 是 tanbopiao 保存网络的自有作品，MCP server exposing pluggable self-healing supervision: probe services, restart with guardrails, and keep an auditable r。对齐收编网络装修标准并持续维护。
+
 > MCP server for pluggable self-healing supervision:
 > probe services over HTTP/TCP (makes outbound probe connections),
 > request restarts via allowlisted commands (v0.1 records the request only,
